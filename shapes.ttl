@@ -1,0 +1,6 @@
+@prefix ex: <https://example.org/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+ex:PumpShape a sh:NodeShape ;
+    sh:targetClass ex:Pump ;
+    sh:property [ sh:path ex:site ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] .
